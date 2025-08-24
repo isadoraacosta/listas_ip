@@ -1,0 +1,1 @@
+Todos os códigos presentes no repositório foram desenvolvidos no momento em que estava aprendendo a programar em C. 
